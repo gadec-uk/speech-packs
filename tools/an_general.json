@@ -1,0 +1,181 @@
+{
+    "path": "AN",
+    "phrases": [
+    {
+        "phrase": "And.",
+        "code": "&"
+    },
+    {
+        "phrase": "calling at",
+        "code": "@"
+    },
+    {
+        "phrase": "First class seating only.",
+        "code": "1"
+    },
+    {
+        "phrase": "Standard class seating only.",
+        "code": "2"
+    },
+    {
+        "phrase": "First and standard class seating is available",
+        "code": "3"
+    },
+    {
+        "phrase": "will arrive in",
+        "code": "A"
+    },
+    {
+        "phrase": "Audio off.",
+        "code": "AF"
+    },
+    {
+        "phrase": "Audio on.",
+        "code": "AO"
+    },
+    {
+        "phrase": "This is a bus service.",
+        "code": "B"
+    },
+    {
+        "phrase": "regret to announce the cancellation of the",
+        "code": "C"
+    },
+    {
+        "phrase": "The next train departing from platform",
+        "code": "D"
+    },
+    {
+        "phrase": "The next train departing will be the",
+        "code": "E"
+    },
+    {
+        "phrase": "This train's destination is",
+        "code": "F"
+    },
+    {
+        "phrase": "is now approaching. please stand back from the platform edge.",
+        "code": "G"
+    },
+    {
+        "phrase": "The train now standing at platform",
+        "code": "H"
+    },
+    {
+        "phrase": "is the",
+        "code": "I"
+    },
+    {
+        "phrase": "We apologise for the late running of this service.",
+        "code": "J"
+    },
+    {
+        "phrase": "We regret to announce the cancellation of the",
+        "code": "K"
+    },
+    {
+        "phrase": "minute",
+        "code": "M"
+    },
+    {
+        "phrase": "minutes",
+        "code": "MS"
+    },
+    {
+        "phrase": "The next train to",
+        "code": "N"
+    },
+    {
+        "phrase": "Only.",
+        "code": "O"
+    },
+    {
+        "phrase": "Platform",
+        "code": "P"
+    },
+    {
+        "phrase": "coaches.",
+        "code": "R"
+    },
+    {
+        "phrase": "service to",
+        "code": "S"
+    },
+    {
+        "phrase": "This train is formed of",
+        "code": "T"
+    },
+    {
+        "phrase": "via",
+        "code": "V"
+    },
+    {
+        "phrase": "Volume level",
+        "code": "VL"
+    },
+    {
+        "phrase": "will be the",
+        "code": "W"
+    },
+    {
+        "phrase": "The next service departing will be the",
+        "code": "X"
+    },
+    {
+        "phrase": "apologises for the late running of this service",
+        "code": "Y"
+    },
+    {
+        "phrase": "In the interests of public safety, customers are reminded not to run when boarding trains at any time.",
+        "code": "S1"
+    },
+    {
+        "phrase": "24 hour CCTV recording is in operation at this station for the purpose of security and safety management.",
+        "code": "S2"
+    },
+    {
+        "phrase": "This is a security announcement. Please be aware that pickpockets are operating in this station so you are advised to keep belongings with you at all times.",
+        "code": "S3"
+    },
+    {
+        "phrase": "This is a British Transport Police announcement. If you spot an unattended item, speak to a member of staff and we'll get it sorted. See it, Say it, Sorted.",
+        "code": "S4"
+    },
+    {
+        "phrase": "Please do not leave your luggage unattended on the station. Luggage left unattended may be removed without warning, destroyed or damaged by the security services.",
+        "code": "S5"
+    },
+    {
+        "phrase": "This is a British Transport Police announcement. Have you noticed any unusual behaviour that didn't seem quite right? If you have then tell a member of staff and we'll deal with it. See it, Say it, Sorted.",
+        "code": "S6"
+    },
+    {
+        "phrase": "In the interests of safety, the riding of skateboards, rollerblades and cycles on this station is prohibited.",
+        "code": "S7"
+    },
+    {
+        "phrase": "For your safety and comfort, this station operates a no smoking policy.",
+        "code": "S8"
+    },
+    {
+        "phrase": "For your own safety, you are reminded to stand behind the yellow line.",
+        "code": "S9"
+    },
+    {
+        "phrase": "In the interests of safety, please stand back from the edge of the platform, until your train comes to a complete stop.",
+        "code": "S10"
+    },
+    {
+        "phrase": "Please buy a ticket before getting on to a train, otherwise you may have to pay a penalty fare.",
+        "code": "S11"
+    },
+    {
+        "phrase": "During the warm weather, please carry water with you, and if you feel unwell, talk to a member of our team.",
+        "code": "S12"
+    },
+    {
+        "phrase": "This is a safety announcement. Due to today's weather, please take extra care whilst on the station. Surfaces may be slippery.",
+        "code": "S13"
+    }
+    ]
+}
