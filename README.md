@@ -1,6 +1,6 @@
 # Speech-Packs [![License Badge](https://img.shields.io/badge/BY--NC--SA%204.0%20License-grey?style=flat&logo=creativecommons&logoColor=white)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-This repository contains station audio announcement Speech Packs for use with the [Matrix Departures Board](https://github.com/gadec-uk/matrix-departures-board) and mini [Departures Board +](https://github.com/gadec-uk/departures-board-plus) open-source software.
+This repository contains station audio announcement Speech Packs for use with the [Matrix Departures Board](https://github.com/gadec-uk/matrix-departures-board) open-source software.
 
 To enable audio station announcements you will need a micro-sd card, formatted as FAT32 with the two speech-packs installed. Copy the contents of the sdcard folder to the root of the micro-sd card, retaining the precise file and folder structure here (the root of the card should contain the manifest.lst, version.json and V1 and V2 folders).
 
